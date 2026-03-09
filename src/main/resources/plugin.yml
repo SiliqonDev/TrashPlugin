@@ -1,0 +1,12 @@
+name: TrashPlugin
+version: '1.0-SNAPSHOT'
+main: dev.siliqon.trashPlugin.TrashPlugin
+api-version: '1.21'
+prefix: TrashPlugin
+authors: [ SiliQon ]
+description: Trash Command Plugin
+commands:
+  trash:
+    description: opens trash menu
+    usage: /<command>
+    permission: trashplugin.use
